@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "voz": true,
   "mas": [],
   "canales": [
@@ -8,7 +8,7 @@
       "numero": 1,
       "nombre": "Caracol",
       "tipo": "app",
-      "paquete": "",
+      "paquete": "com.caracol.streaming",
       "etiquetas": [
         "ditu"
       ]
@@ -18,7 +18,7 @@
       "numero": 2,
       "nombre": "RCN",
       "tipo": "app",
-      "paquete": "",
+      "paquete": "com.rcntv.rcntv",
       "etiquetas": [
         "Canal RCN",
         "RCN"

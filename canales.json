@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "voz": true,
+  "mas": [],
+  "canales": [
+    {
+      "id": "caracol",
+      "numero": 1,
+      "nombre": "Caracol",
+      "tipo": "app",
+      "paquete": "",
+      "etiquetas": [
+        "ditu"
+      ]
+    },
+    {
+      "id": "rcn",
+      "numero": 2,
+      "nombre": "RCN",
+      "tipo": "app",
+      "paquete": "",
+      "etiquetas": [
+        "Canal RCN",
+        "RCN"
+      ]
+    },
+    {
+      "id": "senalcolombia",
+      "numero": 3,
+      "nombre": "Señal Colombia",
+      "tipo": "stream",
+      "url": "https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8",
+      "iptvId": "SenalColombia.co",
+      "dominios": [
+        "rtvc.gov.co"
+      ]
+    },
+    {
+      "id": "canalinstitucional",
+      "numero": 4,
+      "nombre": "Canal Institucional",
+      "tipo": "stream",
+      "url": "https://streaming.rtvc.gov.co/TV_CanalInstitucional_live/smil:live.smil/playlist.m3u8",
+      "iptvId": "CanalInstitucional.co",
+      "dominios": [
+        "rtvc.gov.co"
+      ]
+    },
+    {
+      "id": "teleantioquia",
+      "numero": 5,
+      "nombre": "Teleantioquia",
+      "tipo": "stream",
+      "url": "https://liveingesta118.cdnmedia.tv/teleantioquialive/smil:dvrlive.smil/playlist.m3u8",
+      "iptvId": "Teleantioquia.co",
+      "dominios": [
+        "cdnmedia.tv"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160"
+    },
+    {
+      "id": "telecaribe",
+      "numero": 6,
+      "nombre": "Telecaribe",
+      "tipo": "stream",
+      "url": "https://liveingesta118.cdnmedia.tv/telecaribetvlive/smil:rtmp01.smil/playlist.m3u8",
+      "iptvId": "Telecaribe.co",
+      "dominios": [
+        "cdnmedia.tv"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160"
+    },
+    {
+      "id": "telecaribeplus",
+      "numero": 7,
+      "nombre": "Telecaribe Plus",
+      "tipo": "stream",
+      "url": "https://liveingesta118.cdnmedia.tv/telecaribetvlive/smil:rtmp02.smil/playlist.m3u8",
+      "iptvId": "TelecaribePlus.co",
+      "dominios": [
+        "cdnmedia.tv"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160"
+    },
+    {
+      "id": "telepacifico",
+      "numero": 8,
+      "nombre": "Telepacífico",
+      "tipo": "stream",
+      "url": "https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC021/022/playlist.m3u8",
+      "iptvId": "Telepacifico.co",
+      "dominios": [
+        "enetres.net"
+      ]
+    },
+    {
+      "id": "trece",
+      "numero": 9,
+      "nombre": "Canal Trece",
+      "tipo": "stream",
+      "url": "https://liveingesta118.cdnmedia.tv/trecetvlive/smil:rtmp01.smil/playlist.m3u8",
+      "iptvId": "Trece.co",
+      "dominios": [
+        "cdnmedia.tv"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160"
+    },
+    {
+      "id": "canalcapital",
+      "numero": 10,
+      "nombre": "Canal Capital",
+      "tipo": "stream",
+      "url": "https://mdstrm.com/live-stream-playlist/6952dc88cb62083467eb6ab4.m3u8",
+      "iptvId": "CanalCapital.co",
+      "dominios": [
+        "mdstrm.com"
+      ]
+    },
+    {
+      "id": "teleislas",
+      "numero": 11,
+      "nombre": "Teleislas",
+      "tipo": "stream",
+      "url": "https://5ab772334c39c.streamlock.net/live-teleislas/teleislas/playlist.m3u8",
+      "iptvId": "Teleislas.co",
+      "dominios": [
+        "5ab772334c39c.streamlock.net"
+      ]
+    },
+    {
+      "id": "telemedellin",
+      "numero": 12,
+      "nombre": "Telemedellín",
+      "tipo": "stream",
+      "url": "https://liveingesta118.cdnmedia.tv/tvtelemedellinlive/smil:rtmp01.smil/playlist.m3u8",
+      "iptvId": "Telemedellin.co",
+      "dominios": [
+        "cdnmedia.tv"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160"
+    },
+    {
+      "id": "televid",
+      "numero": 13,
+      "nombre": "Televid",
+      "tipo": "stream",
+      "url": "https://liveingesta118.cdnmedia.tv/televidtvlive/smil:rtmp01.smil/playlist.m3u8",
+      "iptvId": "TeleVid.co",
+      "dominios": [
+        "cdnmedia.tv"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160"
+    },
+    {
+      "id": "teleamiga",
+      "numero": 14,
+      "nombre": "Teleamiga",
+      "tipo": "stream",
+      "url": "https://liveingesta118.cdnmedia.tv/teleamigatvlive/smil:dvrlive.smil/playlist.m3u8",
+      "iptvId": "TeleAmiga.co",
+      "dominios": [
+        "cdnmedia.tv"
+      ],
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160"
+    }
+  ]
+}

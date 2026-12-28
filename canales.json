@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "voz": true,
   "mas": [],
   "canales": [
@@ -106,19 +106,8 @@
       "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160"
     },
     {
-      "id": "canalcapital",
-      "numero": 10,
-      "nombre": "Canal Capital",
-      "tipo": "stream",
-      "url": "https://mdstrm.com/live-stream-playlist/6952dc88cb62083467eb6ab4.m3u8",
-      "iptvId": "CanalCapital.co",
-      "dominios": [
-        "mdstrm.com"
-      ]
-    },
-    {
       "id": "teleislas",
-      "numero": 11,
+      "numero": 10,
       "nombre": "Teleislas",
       "tipo": "stream",
       "url": "https://5ab772334c39c.streamlock.net/live-teleislas/teleislas/playlist.m3u8",
@@ -129,7 +118,7 @@
     },
     {
       "id": "telemedellin",
-      "numero": 12,
+      "numero": 11,
       "nombre": "Telemedellín",
       "tipo": "stream",
       "url": "https://liveingesta118.cdnmedia.tv/tvtelemedellinlive/smil:rtmp01.smil/playlist.m3u8",
@@ -141,7 +130,7 @@
     },
     {
       "id": "televid",
-      "numero": 13,
+      "numero": 12,
       "nombre": "Televid",
       "tipo": "stream",
       "url": "https://liveingesta118.cdnmedia.tv/televidtvlive/smil:rtmp01.smil/playlist.m3u8",
@@ -153,7 +142,7 @@
     },
     {
       "id": "teleamiga",
-      "numero": 14,
+      "numero": 13,
       "nombre": "Teleamiga",
       "tipo": "stream",
       "url": "https://liveingesta118.cdnmedia.tv/teleamigatvlive/smil:dvrlive.smil/playlist.m3u8",
@@ -162,6 +151,17 @@
         "cdnmedia.tv"
       ],
       "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160"
+    },
+    {
+      "id": "canalcapital",
+      "numero": 14,
+      "nombre": "Canal Capital",
+      "tipo": "stream",
+      "url": "https://mdstrm.com/live-stream-playlist/6952dc88cb62083467eb6ab4.m3u8",
+      "iptvId": "CanalCapital.co",
+      "dominios": [
+        "mdstrm.com"
+      ]
     }
   ]
 }
